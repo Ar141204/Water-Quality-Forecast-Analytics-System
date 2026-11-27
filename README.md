@@ -128,9 +128,10 @@ To ensure instant response times during user interactions:
     python precompute_cache.py
     ```
 
-## 👥 Authors
+## 👥 Authors & Contributors
 
 *   **Abdul Rahman M** - *Lead Developer, Research & Implementation*
+*   **FIRNAAS AHSAN R** ([@FIRNAAS-AHSAN-R](https://github.com/FIRNAAS-AHSAN-R)) - *Contributor, Research & Implementation*
 
 ## 📄 License
 
